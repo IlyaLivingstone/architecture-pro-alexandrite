@@ -1,0 +1,19 @@
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Minikube / K8s temp
+*.tmp
+
+# Local screenshot tooling
+.venv-screenshot/
